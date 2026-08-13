@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apex-appliance-demo.vercel.app/sitemap.xml
